@@ -1,106 +1,89 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:1F6FEB&height=140&text=TRINASH%20KUHAN&fontColor=FFFFFF&fontSize=44&desc=Computer%20Networks%20%26%20Security%20%7C%20UTM&descAlignY=75&descSize=18" alt="Trinash Kuhan, Computer Networks and Security, UTM" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:00FF9C&height=180&section=header&text=TRINASH%20KUHAN&fontColor=FFFFFF&fontSize=48" alt="Trinash Kuhan" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Scanning+host...;Host+is+up:+trinash;Services+detected:+networking%2C+security%2C+code" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00FF9C&center=true&vCenter=true&width=600&lines=%3E+ping+trinash...+reply+received;%3E+Computer+Networks+%26+Security+%40+UTM;%3E+ssh+into+my+journey..." alt="Typing animation" />
 </p>
 
-## 🔍 Scan Report
+## 🖥️ `show running-config`
 
-```text
-$ nmap -sV trinash
+```bash
+Router> enable
+Router# show running-config
 
-Host is up (still learning).
-
-PORT      STATE   SERVICE       VERSION
-22/tcp    open    networking    Cisco Packet Tracer
-80/tcp    open    programming   C++, Python
-443/tcp   open    security      exploring
-3306/tcp  open    database      SQL, relational design
-
-Service Info: Host: UTM; Major: Computer Networks and Security
+hostname TRINASH-KUHAN
+!
+interface Education0/0
+ description Universiti Teknologi Malaysia (UTM)
+ specialization Computer-Networks-and-Security
+ no shutdown
+!
+interface Skills0/1
+ languages C++ Python SQL
+ tools Git GitHub Linux Cisco-Packet-Tracer
+ no shutdown
+!
+router ospf career
+ network cybersecurity area 0
+ network network-infrastructure area 0
+!
+end
 ```
 
-## 👨‍💻 About Me
-
-I'm a Computer Science undergraduate at **Universiti Teknologi Malaysia (UTM)**, specializing in **Computer Networks and Security**. I'm passionate about understanding how technology works beneath the surface, and I'm strengthening my foundations to learn how secure and reliable systems are designed.
-
-## 🛠️ Arsenal
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,python,mysql,linux,git,github,vscode,pycharm&theme=dark" alt="C++, Python, MySQL, Linux, Git, GitHub, VS Code, PyCharm" />
-</p>
-
-## 🗺️ Focus Map
+## 🌐 Learning Topology
 
 ```mermaid
-mindmap
-  root((Trinash))
-    Networking
-      Protocols
-      Packet Tracer
-    Security
-      Defensive practices
-      Secure architecture
-    Development
-      C++
-      Python
-      SQL
-    AI
-      Practical applications
+graph LR
+    ME((Trinash)) --> NET[Networking]
+    ME --> SEC[Security]
+    ME --> DEV[Development]
+    NET --> PT[Cisco Packet Tracer]
+    NET --> PROTO[Network Protocols]
+    SEC --> ARCH[Secure Architecture]
+    DEV --> CPP[C++ / Python]
+    DEV --> DB[SQL Database Design]
 ```
 
-## 📂 Projects
+## ⚙️ Tech Stack
 
-<details open>
-<summary><b>Coursework builds</b></summary>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,python,mysql,linux,git,github,vscode,pycharm&theme=dark" alt="Tech stack" />
+</p>
+
+## 📂 Coursework Projects
 
 | Project | What it covers | Focus |
 | --- | --- | --- |
 | **Real Estate Management System** | Group project, design phase | `C++` |
-| **Rural Clinic Appointment & Records System** | Group database design | `ERD` `EERD` |
+| **Rural Clinic Appointment & Records System** | Group database design | `ERD` `EERD` `Data Dictionary` |
 | **Pick-a-Tutor** | Peer tutoring platform | `System Analysis & Design` |
-
-</details>
 
 ## 🏆 Certifications
 
-| Certificate | Issuer | Date |
-| --- | --- | --- |
-| Exploring Networking with Cisco Packet Tracer | Cisco Networking Academy | 18 Oct 2026 |
-| Getting Started with Cisco Packet Tracer | Cisco Networking Academy | 15 Oct 2026 |
+![Cisco](https://img.shields.io/badge/Cisco-Exploring_Networking_with_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco-Getting_Started_with_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
 
-## 🛰️ Lab Roadmap
-
-- [ ] VLANs and inter-VLAN routing
-- [ ] DHCP and ACLs
-- [ ] Packet analysis with Wireshark
-
-## 📊 Telemetry
+## 📊 GitHub Telemetry
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=TrinashKuhan&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TrinashKuhan&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=TrinashKuhan&show_icons=true&theme=chartreuse-dark&hide_border=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TrinashKuhan&layout=compact&theme=chartreuse-dark&hide_border=true" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=TrinashKuhan&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=TrinashKuhan&theme=chartreuse-dark&hide_border=true" alt="GitHub streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TrinashKuhan&theme=github-compact&hide_border=true" alt="Activity graph" />
-</p>
-
-## 📡 Connect
+## 📡 Establish Connection
 
 <p align="center">
   <a href="https://www.linkedin.com/in/trinash-kuhan-3713a1324">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:trinash@graduate.utm.my">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
-<p align="center"><i>"The best way to predict the future is to build it."</i></p>
+<p align="center"><code>Connection closed by foreign host. Thanks for visiting!</code></p>
